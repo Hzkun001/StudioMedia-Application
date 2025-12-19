@@ -103,10 +103,10 @@ The app requests the following runtime permissions:
 
 ## 📸 Screenshots
 
-| Home Dashboard | Video Player | Camera Preview |
-|:---:|:---:|:---:|
-| *(Place Screenshot Here)* | *(Place Screenshot Here)* | *(Place Screenshot Here)* |
-| *Glassmorphism UI & Animations* | *Zoomable Video Surface* | *Interactive Image Capture* |
+|                                                            Home Dashboard                                                            | Video Player | Camera Preview |
+|:------------------------------------------------------------------------------------------------------------------------------------:|:---:|:---:|
+| <img width="1080" height="1600" alt="Image" src="https://github.com/user-attachments/assets/7a06a08f-49dc-468c-89f8-029a18334bbd" /> | *(Place Screenshot Here)* | *(Place Screenshot Here)* |
+|                                                   *Glassmorphism UI & Animations*                                                    | *Zoomable Video Surface* | *Interactive Image Capture* |
 
 ---
 
