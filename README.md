@@ -111,6 +111,6 @@ The app requests the following runtime permissions:
 ---
 
 <p align="center">
-  Created with ❤️ by <b>Akhmad Hafidz Ardianto</b><br>
-  Mobile Programming • UIN Antasari
+  Created with ❤️ by <b>Hzkun</b><br>
+  Mobile Programming
 </p>
