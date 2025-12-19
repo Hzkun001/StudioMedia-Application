@@ -5,7 +5,7 @@
 ![Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpack-compose)
 ![Material3](https://img.shields.io/badge/Design-Material%203-757575?style=for-the-badge&logo=material-design)
 
-**Smart Media** is a comprehensive Android multimedia application designed to demonstrate advanced capabilities in audio processing, video playback, and image manipulation. Built entirely with **Jetpack Compose**, this project showcases a modern, high-fidelity user interface featuring **Glassmorphism**, animated gradients, and fluid gesture interactions.
+**Studio Media** is a comprehensive Android multimedia application designed to demonstrate advanced capabilities in audio processing, video playback, and image manipulation. Built entirely with **Jetpack Compose**, this project showcases a modern, high-fidelity user interface featuring **Glassmorphism**, animated gradients, and fluid gesture interactions.
 
 ---
 
