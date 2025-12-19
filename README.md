@@ -103,10 +103,10 @@ The app requests the following runtime permissions:
 
 ## 📸 Screenshots
 
-|                                                            Home Dashboard                                                            | Video Player | Camera Preview |
-|:------------------------------------------------------------------------------------------------------------------------------------:|:---:|:---:|
-| <img width="1080" height="1600" alt="Image" src="https://github.com/user-attachments/assets/7a06a08f-49dc-468c-89f8-029a18334bbd" /> | *(Place Screenshot Here)* | *(Place Screenshot Here)* |
-|                                                   *Glassmorphism UI & Animations*                                                    | *Zoomable Video Surface* | *Interactive Image Capture* |
+|                                                           Home Dashboard                                                            |                                                            Video Player                                                             |                                                           Camera Preview                                                            |
+|:-----------------------------------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------------------:|
+| <img width="720" height="1080" alt="Image" src="https://github.com/user-attachments/assets/7a06a08f-49dc-468c-89f8-029a18334bbd" /> | <img width="720" height="1080" alt="Image" src="https://github.com/user-attachments/assets/47a60487-ebe5-49aa-b284-7f88b61472eb" /> | <img width="720" height="1080" alt="Image" src="https://github.com/user-attachments/assets/463fec6b-fa3e-4ec4-a9c9-573adf3f369f" /> |
+|                                                   *Glassmorphism UI & Animations*                                                   |                                                      *Zoomable Video Surface*                                                       |                                                     *Interactive Image Capture*                                                     |
 
 ---
 
